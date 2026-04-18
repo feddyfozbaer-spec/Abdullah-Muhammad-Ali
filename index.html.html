@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Abdullah - Elite Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Inter',sans-serif;background:#050814;color:#e5e7eb}
+header{padding:60px 20px;text-align:center;background:#0f172a}
+h1{margin:0;font-size:44px}
+p{color:#94a3b8}
+.container{max-width:1100px;margin:auto;padding:20px}
+.section{margin:60px 0}
+.section h2{border-left:4px solid #38bdf8;padding-left:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px}
+.card{background:#111827;padding:18px;border-radius:16px;transition:.3s;border:1px solid #1f2937}
+.card:hover{transform:translateY(-6px);border-color:#38bdf8}
+a{color:#38bdf8;text-decoration:none}
+.tag{display:inline-block;background:#1f2937;padding:4px 8px;font-size:12px;border-radius:6px;margin-top:8px}
+iframe{width:100%;height:250px;border:none;border-radius:10px;margin-top:10px}
+.timeline{border-left:3px solid #38bdf8;padding-left:20px;margin-top:20px}
+.timeline div{margin-bottom:20px}
+.featured{background:linear-gradient(135deg,#0ea5e9,#2563eb);padding:20px;border-radius:16px;color:white}
+footer{text-align:center;padding:30px;color:#64748b}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);justify-content:center;align-items:center}
+.modal-content{width:90%;max-width:900px;height:80vh;background:#0f172a;border-radius:14px;overflow:hidden}
+.close{position:absolute;top:20px;right:30px;font-size:30px;color:white;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Abdullah</h1>
+<p>Young Developer • Game Creator • Future GED Graduate</p>
+</header>
+
+<div class="container">
+
+<section class="section">
+<h2>👨‍💻 About Abdullah</h2>
+<div class="card">
+Abdullah is a young and passionate developer who started coding at an early age. He has already built multiple games with thousands of users, including one project that crossed 200,000+ plays.
+<br><br>
+Alongside programming, he is preparing for the GED while building strong skills in mathematics, science, and problem-solving.
+<br><br>
+His focus is on continuous learning, creativity, and building real-world projects from a young age.
+</div>
+</section>
+
+<section class="section">
+<h2>🏆 Featured Project</h2>
+<div class="featured">
+<h3>Pepe Rates Art</h3>
+<p>🚀 200,000+ Plays — High engagement game showcasing creativity and user interaction.</p>
+<p><b>Total Game Plays:</b> 238,000+ across all projects</p>
+<iframe src="https://www.astrocade.com/games/pepe-rates-art/01KFK0PBKHNYXZCD0819RXQBM3"></iframe>
+<a href="https://www.astrocade.com/games/pepe-rates-art/01KFK0PBKHNYXZCD0819RXQBM3" target="_blank">Open Full Game</a>
+</div>
+</section>
+
+<section class="section">
+<h2>🎮 Game Projects</h2>
+<div class="grid">
+
+<div class="card">
+<b>Slither.io</b> (23K Plays)
+<iframe src="https://www.astrocade.com/games/slither-io/01KHJZG6M78AJTZ5QESNDG6YR7"></iframe>
+<a href="https://www.astrocade.com/games/slither-io/01KHJZG6M78AJTZ5QESNDG6YR7" target="_blank">Open</a>
+</div>
+
+<div class="card">
+<b>Dinosaur Rawr</b> (3K Plays)
+<iframe src="https://www.astrocade.com/games/dinosaur-rawr/01KA92H5C80R1PTB17Z1XB5GQP"></iframe>
+<a href="https://www.astrocade.com/games/dinosaur-rawr/01KA92H5C80R1PTB17Z1XB5GQP" target="_blank">Open</a>
+</div>
+
+<div class="card">
+<b>Freddos</b> (5K Plays)
+<iframe src="https://www.astrocade.com/games/five-nights-at-freddos/01K9CE6MCCR7T9QD36ATBMXX51"></iframe>
+<a href="https://www.astrocade.com/games/five-nights-at-freddos/01K9CE6MCCR7T9QD36ATBMXX51" target="_blank">Open</a>
+</div>
+
+<div class="card">
+<b>Freddos 3</b> (1K Plays)
+<iframe src="https://www.astrocade.com/games/five-nights-at-freddos-3/01KH3D3M2MTD4Z8WJ6EW3D66M1"></iframe>
+<a href="https://www.astrocade.com/games/five-nights-at-freddos-3/01KH3D3M2MTD4Z8WJ6EW3D66M1" target="_blank">Open</a>
+</div>
+
+<div class="card">
+<b>Serpent Bloom</b> (6K Plays)
+<iframe src="https://www.astrocade.com/games/serpent-bloom/01K6FVMHR51PWEZRER0WR2H4AV"></iframe>
+<a href="https://www.astrocade.com/games/serpent-bloom/01K6FVMHR51PWEZRER0WR2H4AV" target="_blank">Open</a>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>📜 Certificates (Click to View)</h2>
+<div class="grid">
+<div class="card" onclick="openCert('https://drive.google.com/file/d/17TSdg4gFFL9GLxKC7e5nb31sM6YLQBo9/preview')">Certificate 1</div>
+<div class="card" onclick="openCert('https://drive.google.com/file/d/1HrqvHtHxKyYgEu4F1Qe2ARj8VSnTWZql/preview')">Certificate 2</div>
+<div class="card" onclick="openCert('https://drive.google.com/file/d/12emMxwQNEVTHBhKXJRNgEYTcb5bbNjtv/preview')">Certificate 3</div>
+<div class="card" onclick="openCert('https://drive.google.com/file/d/1a1AdizXSaTbfSr_uk1ZqxBD07OAzi-Eh/preview')">Certificate 4</div>
+<div class="card" onclick="openCert('https://drive.google.com/file/d/1CMdspY7-3pkay6ioswmF1NwaMeRxDcBY/preview')">Certificate 5</div>
+<div class="card" onclick="openCert('https://drive.google.com/file/d/1XZYmgC936J9y0yyiMDUyPwIFh62oKvyJ/preview')">Certificate 6</div>
+<div class="card" onclick="openCert('https://drive.google.com/file/d/1RCls_YKLO8lYBdJjouSnjt-1hSy2KpUW/preview')">Certificate 7</div>
+<div class="card" onclick="openCert('https://drive.google.com/file/d/1xNenQHb0Pa8-xgZuvdgSnMdVsa11u4Dn/preview')">Certificate 8</div>
+</div>
+</section>
+
+<section class="section">
+<h2>📈 Growth Timeline</h2>
+<div class="timeline">
+<div>2023 → Started coding journey</div>
+<div>2024 → Completed multiple Codingal certifications</div>
+<div>2024 → Built games reaching 200K+ plays</div>
+<div>2025 → Advanced learning + Khan Academy achievements</div>
+<div>Ongoing → Preparing for GED</div>
+</div>
+</section>
+
+<section class="section">
+<h2>🎯 Future Goals</h2>
+<div class="card">
+- Complete GED with strong academic foundation<br>
+- Continue building advanced games and applications<br>
+- Learn professional programming (Web & App Development)<br>
+- Build projects with real-world impact
+</div>
+</section>
+
+</div>
+
+<div class="modal" id="modal">
+<div class="modal-content"><iframe id="certFrame"></iframe></div>
+<div class="close" onclick="closeCert()">×</div>
+</div>
+
+<footer>
+Elite Portfolio • Built for Future Academic & Career Success
+</footer>
+
+<script>
+function openCert(link){
+ document.getElementById('modal').style.display='flex';
+ document.getElementById('certFrame').src=link;
+}
+function closeCert(){
+ document.getElementById('modal').style.display='none';
+ document.getElementById('certFrame').src='';
+}
+</script>
+
+</body>
+</html>
